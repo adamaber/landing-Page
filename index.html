@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>صفحة هبوط — آدم</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f8fafc; --card:#ffffff; --accent:#0ea5a4; --text:#0f172a; --muted:#6b7280;
+    }
+    *{box-sizing:border-box}
+    body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text);margin:0;line-height:1.45}
+    .container{max-width:1100px;margin:0 auto;padding:32px}
+
+    /* NAV */
+    header{background:transparent;padding:18px 0;position:sticky;top:0;backdrop-filter:blur(6px);z-index:10}
+    .nav{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    .logo{font-weight:700;color:var(--text);letter-spacing:0.4px}
+    .nav-links{display:flex;gap:12px}
+    .nav a{padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--text);font-weight:600}
+    .nav a.cta{background:var(--accent);color:#fff}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:32px 0}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.9));border-radius:14px;padding:28px;box-shadow:0 8px 30px rgba(2,6,23,0.06)}
+    h1{font-size:34px;margin:0 0 10px}
+    p.lead{color:var(--muted);margin:0 0 18px}
+    .buttons{display:flex;gap:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-ghost{border:1px solid rgba(15,23,42,0.06);background:transparent;color:var(--text)}
+
+    /* FEATURES */
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+    .feature{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+    .feature h4{margin:8px 0 4px;font-size:15px}
+    .feature p{margin:0;color:var(--muted);font-size:13px}
+
+    /* PROJECTS */
+    .projects{margin:36px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .proj{background:var(--card);padding:14px;border-radius:10px;min-height:120px}
+
+    /* CTA BANNER */
+    .cta-banner{background:linear-gradient(90deg, rgba(14,165,164,0.12), rgba(99,102,241,0.06));padding:22px;border-radius:12px;display:flex;justify-content:space-between;align-items:center;margin:32px 0}
+
+    /* CONTACT */
+    footer{padding:36px 0;color:var(--muted)}
+    .socials{display:flex;gap:10px}
+    .pill{background:#fff;padding:8px 12px;border-radius:999px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .features{grid-template-columns:repeat(2,1fr)}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:540px){
+      .features{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      h1{font-size:26px}
+      .hero{gap:14px}
+      .nav-links{display:none}
+    }
+
+    /* small animation */
+    .fade-up{transform:translateY(8px);opacity:0;transition:all .5s cubic-bezier(.2,.9,.3,1)}
+    .show{transform:none;opacity:1}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">Adam — Portfolio</div>
+      <nav class="nav-links">
+        <a href="#features">الخدمات</a>
+        <a href="#projects">مشاريعي</a>
+        <a href="#contact">تواصل</a>
+        <a class="cta" href="#contact">اطلب الآن</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-card hero" aria-label="Hero">
+      <div>
+        <h1 class="fade-up">أصنع مواقع سريعة وجذابة — جاهز لمشروعك التالي؟</h1>
+        <p class="lead fade-up">مطور ويب Frontend &amp; Full‑Stack. تصميم مبسّط، أداء قوي، وتحويل زوار إلى عملاء.</p>
+        <div class="buttons fade-up">
+          <a class="btn btn-primary" href="#contact">اطلب عرض سعر</a>
+          <a class="btn btn-ghost" href="#projects">شاهد مشاريعي</a>
+        </div>
+
+        <div class="features" style="margin-top:18px">
+          <div class="feature fade-up">
+            <strong>تسليم سريع</strong>
+            <p>صفحات محترفة خلال أيام مع توافق كامل للموبايل.</p>
+          </div>
+          <div class="feature fade-up">
+            <strong>تصميم مخصص</strong>
+            <p>تصميم بسيط وجذاب يتناسب مع هويتك التجارية.</p>
+          </div>
+          <div class="feature fade-up">
+            <strong>تحسين SEO</strong>
+            <p>هيكلة سليمة لتحسين الظهور في محركات البحث.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside style="text-align:center">
+        <div style="background:linear-gradient(180deg,#ffffff, #f1fbfa);border-radius:12px;padding:14px;box-shadow:0 10px 30px rgba(2,6,23,0.06);">
+          <img src="https://via.placeholder.com/360x220.png?text=Landing+Preview" alt="معاينة" style="width:100%;border-radius:8px;display:block;margin-bottom:12px">
+          <div style="font-weight:600">صفحة هبوط جاهزة</div>
+          <div style="color:var(--muted);font-size:13px">جاهزة للتخصيص — غير النص والصور بسهولة</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects" class="projects">
+      <h3>نماذج سريعة</h3>
+      <div class="grid" style="margin-top:12px">
+        <div class="proj fade-up">
+          <strong>منتج واحد</strong>
+          <p style="color:var(--muted)">صفحة لعرض منتج مع زر شراء ومراجعات سريعة.</p>
+        </div>
+        <div class="proj fade-up">
+          <strong>خدمة شخصية</strong>
+          <p style="color:var(--muted)">صفحة لحجز خدمة مع استمارة سريعة وطرق دفع.</p>
+        </div>
+        <div class="proj fade-up">
+          <strong>محفظة أعمال</strong>
+          <p style="color:var(--muted)">عرض مشاريعك بأناقة مع روابط مباشرة للمعاينة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner">
+      <div>
+        <strong>هل تريد صفحة هبوط الآن؟</strong>
+        <div style="color:var(--muted);font-size:14px">أرسل التفاصيل (اسم المشروع، هدف الصفحة، ولوجو) وسأرد بعرض مخصص.</div>
+      </div>
+      <div>
+        <a href="#contact" class="pill">أرسل التفاصيل</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>تواصل معي</h3>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;align-items:center">
+        <div style="flex:1;min-width:260px;background:var(--card);padding:18px;border-radius:10px;box-shadow:0 8px 30px rgba(2,6,23,0.04)">
+          <form id="leadForm">
+            <label>الاسم</label>
+            <input type="text" name="name" required style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6edf0">
+            <label>البريد / رقم</label>
+            <input type="text" name="contact" required style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6edf0">
+            <label>وصف مختصر</label>
+            <textarea name="message" rows="4" style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #e6edf0"></textarea>
+            <button type="submit" class="btn btn-primary" style="width:100%">أرسل</button>
+          </form>
+        </div>
+
+        <div style="min-width:200px">
+          <div style="background:var(--card);padding:14px;border-radius:10px;box-shadow:0 8px 30px rgba(2,6,23,0.04)">
+            <div style="font-weight:700">Adam Aber</div>
+            <div style="color:var(--muted);font-size:13px;margin:6px 0">مطور ويب — Egypt</div>
+            <div class="socials" style="margin-top:8px">
+              <a class="pill" href="#">WhatsApp</a>
+              <a class="pill" href="#">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer style="margin-top:36px">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+        <div style="color:var(--muted)">© "Adam" — جميع الحقوق محفوظة</div>
+        <div style="color:var(--muted);font-size:13px">تصميم سريع لصفحة هبوط • قابل للتخصيص</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // simple animations on scroll
+    const obs = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{if(e.isIntersecting) e.target.classList.add('show')})
+    },{threshold:0.12});
+    document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+
+    // fake form submit (replace with AJAX or form action)
+    document.getElementById('leadForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const form = new FormData(this);
+      alert('تم الإرسال — سأراجع التفاصيل وأرد عليك.\n' + form.get('name') );
+      this.reset();
+    });
+  </script>
+</body>
+</html>
